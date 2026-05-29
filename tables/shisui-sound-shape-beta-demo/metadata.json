@@ -1,0 +1,10 @@
+{
+  "id": "shisui-sound-shape-beta-demo",
+  "name": "拾穗音形 Beta 演示码表",
+  "version": "2026.05-demo.1",
+  "license": "CC0-1.0",
+  "author": "拾穗跟打器",
+  "entryCount": 26,
+  "format": "character-code-tsv",
+  "description": "自研演示码表，覆盖拾穗跟打器内置训练中常见的少量单字，适合体验编码诊断流程。"
+}

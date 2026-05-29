@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "updatedAt": "2026-05-29",
+  "items": [
+    {
+      "id": "shisui-sound-shape-beta-demo",
+      "name": "拾穗音形 Beta 演示码表",
+      "summary": "自研演示码表，覆盖拾穗跟打器内置训练中常见的少量单字，适合体验编码诊断流程。",
+      "inputProfile": "拾穗音形 / 演示",
+      "kind": "download",
+      "downloadURL": "https://raw.githubusercontent.com/rockythink/shisui-typing-code-tables/main/tables/shisui-sound-shape-beta-demo/code-table.tsv",
+      "sourceURL": "https://github.com/rockythink/shisui-typing-code-tables/tree/main/tables/shisui-sound-shape-beta-demo",
+      "license": "CC0-1.0",
+      "licenseURL": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "author": "拾穗跟打器",
+      "version": "2026.05-demo.1",
+      "sha256": "6234d555967be75fcec5801657d0d23078a68f513e4423dc99db1ca3b88ad929",
+      "entryCount": 26,
+      "redistributionAllowed": true,
+      "commercialUseAllowed": true,
+      "requiresAttribution": false,
+      "isRecommended": true,
+      "notes": "这是体验用小表，不是完整输入法码表。"
+    },
+    {
+      "id": "local-rime-or-tsv-import",
+      "name": "从本地 Rime/TSV 码表导入",
+      "summary": "适合小鹤、五笔、虎码、仓颉等授权不清或个人自用码表。App 只读取你的本地文件，不托管、不上传。",
+      "inputProfile": "通用本地码表",
+      "kind": "guide",
+      "downloadURL": null,
+      "sourceURL": null,
+      "license": "用户自备",
+      "licenseURL": null,
+      "author": "用户本地文件",
+      "version": "manual",
+      "sha256": null,
+      "entryCount": null,
+      "redistributionAllowed": false,
+      "commercialUseAllowed": false,
+      "requiresAttribution": false,
+      "isRecommended": true,
+      "notes": "授权不清的完整码表不进入官方仓库，优先走本地导入。",
+      "importInstructions": "在设置里点击“导入码表”，选择 TSV、空格分隔文本，或 Rime .dict.yaml。当前版本优先读取单字编码。"
+    }
+  ]
+}
